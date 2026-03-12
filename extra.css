@@ -1,0 +1,155 @@
+body{
+background: linear-gradient(135deg, #0f0f0f, #1a1a2e, #16213e);
+text-align: center;
+}
+.tale{
+ margin-left: 1000px; 
+}
+
+.you{
+  background-color: rgb(217, 0, 0);
+}
+.a{
+    background-color: rgb(239, 59, 128);
+}
+table{
+        border: 2px;
+     width: 500px;
+     height: 200px;
+     background-color: black;
+}
+h2{
+    width: 350px;
+    color:rgb(244, 7, 7) ;
+}
+video{
+     width: 450px;
+     height: 820px;    
+}
+.bigbox{
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  align-items: center;
+}
+table tr:hover {
+  background-color: #ff004c;
+  transition: 0.3s;
+}
+table {
+  border-radius: 10px;
+
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.4);
+}
+.content {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 80px; 
+    margin-top: 80px;
+}
+
+.video-box video {
+     height: 800px; 
+    width: 450px;
+    border-radius: 15px;
+    box-shadow: 0 0 25px red;
+}
+
+.table-box table {
+    border-collapse: collapse;
+    background: linear-gradient(45deg, #ff0055, #ff3399);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 25px #ff0055;
+}
+
+/* Bul bet telefonda da koriw qolayli boliwi ushin(chatgptden aldim) */
+@media (max-width: 768px) {
+    .content {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+.stats-section, .weapon-section {
+    text-align: center;
+    margin-top: 80px;
+    color: white;
+}
+
+.stats-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.stat-box {
+    background: #111;
+    padding: 25px;
+    width: 180px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px red;
+    transition: 0.3s;
+}
+
+.stat-box:hover {
+    transform: translateY(-10px);
+}
+
+.weapon-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.weapon-card {
+    background: linear-gradient(45deg, #ff0033, #990000);
+    padding: 20px;
+    width: 220px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px red;
+    transition: 0.3s;
+}
+
+.weapon-card:hover {
+    transform: scale(1.05);
+}
+.INF{
+    background-color: #0f0f0f;
+    width: 300px;
+}
+
+
+
+
+
+.menu {
+    position: fixed;    
+    top: 0;
+    left: 0;
+    width: 100%;         
+    background: black;   
+    padding: 15px 0;
+    text-align: center;   
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+
+.hr {
+    text-decoration: none;
+    color: white;
+    margin: 0 20px;
+    padding: 8px 18px;
+    font-weight: bold;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+.hr:hover {
+    background-color: orange;
+    box-shadow: 0 0 15px orange;
+    transform: scale(1.1);
+}

@@ -1,0 +1,133 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+body{
+    min-height:100vh;   /*vh = viewport height (ekran balandligi) */
+    background: linear-gradient(135deg,#14001f,#3a0066,#8a2be2);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+     font-family:'Orbitron', sans-serif;
+     
+}
+
+.container{
+    width:90%;
+    max-width:900px;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(15px);
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 0 40px #8a2be2;
+    color:white;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:30px;
+    color:#00ffff;  
+}
+
+form{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+
+.input-box label,
+.full-box label{
+    font-size:14px;
+    margin-bottom:5px;
+    display:block;
+}
+
+input, select, textarea{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#1e1e2f;
+    color:white;
+    outline:none;
+    transition:0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    box-shadow:0 0 10px #00ffff;
+}
+
+textarea{
+    
+    height:100px;
+}
+
+.full-box{
+    grid-column:1 / 3;
+}
+
+button{
+    grid-column:1 / 3;
+    padding:15px;
+    border:none;
+    border-radius:30px;
+    background: linear-gradient(90deg,#00ffff,#8a2be2);
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+ 
+}
+
+
+    
+
+/* basqa platformalrga (telefon) sayt qolayli koriniw ushin */
+@media(max-width:768px){
+    form{
+        grid-template-columns:1fr;
+    }
+
+    .full-box,
+    button{
+        grid-column:1;
+    }
+}
+
+
+.menu {
+    position: fixed;    
+    top: 0;
+    left: 0;
+    width: 100%;         
+    background: black;   
+    padding: 15px 0;
+    text-align: center;   
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+
+.hr {
+    text-decoration: none;
+    color: white;
+    margin: 0 20px;
+    padding: 8px 18px;
+    font-weight: bold;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+.hr:hover {
+    background-color: orange;
+    box-shadow: 0 0 15px orange;
+    transform: scale(1.1);
+}

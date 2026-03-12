@@ -1,0 +1,158 @@
+body {
+    background-image: url(org.jpg);
+    text-align: center;
+    background-repeat: no-repeat;    
+    background-size: cover;  
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    flex-direction: column;
+    margin-left: 300px;
+    margin-top: 100px;
+      padding-top: 100px;
+}
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    background-color: orange;
+      border-radius: 20px;
+    width: 430px;
+    font-size: 3em;
+    color: #070238e2;
+    margin-left:  17%;
+    text-align: center;
+    
+}
+header h1:hover{
+  color: rgb(108, 90, 0);
+  cursor: pointer;
+ transform: scale(1.1);
+}
+
+.gallery {
+    margin-left: -165px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    width: 100%;
+}
+.fotolar {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    background-color: #fff;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+   
+}
+
+.fotolar img {
+    width: 100%;
+    height: 250px; 
+    object-fit: cover;
+    display: block;
+    
+}
+
+.fotolar:hover {
+    transform: translateY(-10px);
+}
+
+.main-wrapper {
+    width: 100%;        /* Mobil qurilmada to'liq ekran */
+    padding: 0 15px;    /* Chetlariga ozgina bo'shliq (ekranga yopishib qolmasligi uchun) */
+    margin: 0 auto;     /* Elementni o'rtaga tekislaydi */
+    box-sizing: border-box; /* Padding kenglikka ta'sir qilmasligi uchun */
+}
+
+/* Katta ekranlarda (Kompyuterlarda) */
+@media (min-width: 1024px) {
+    .main-wrapper {
+        max-width: 1140px; /* Sayt juda yoyilib ketmasligi uchun chegara */
+    }
+}
+.conteyner {
+    margin-left: -700px;
+    margin-top: 100px;
+ display: grid;  /*   GRIIIIID */
+  grid-auto-flow: column; /* Suwretlerdi 1 qatarga tekisleydi*/
+  justify-content: center; 
+  align-items: center;    
+  gap: 15px;
+margin-right: -310px;
+
+}
+
+
+.minifoto {
+  background-color: #333;
+  border: 2px solid #ffcc00;
+  border-radius: 10px;
+  width: 180px;
+  height: 215px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center; 
+}
+
+.minifoto:hover {
+          cursor: pointer;  
+  transform: scale(1.1);
+  background-color: #444;
+}
+
+.minifoto img {
+  width: 110px;
+  height:160px;
+  border-radius: 50%;
+  margin-bottom: 30px;
+}
+
+.minifoto h3 {
+  margin: 0;
+  color: #ffcc00;
+  font-size: 16px;
+}
+h1{
+  background-color: orange;
+  width: 280px;
+  border-radius: 10px;
+  margin-left: 240px;
+
+}
+h1:hover{
+      cursor: pointer;
+ transform: scale(1.1);
+}
+
+.menu {
+    position: fixed;    
+    top: 0;
+    left: 0;
+    width: 100%;         
+    background: black;   
+    padding: 15px 0;
+    text-align: center;   
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+
+.hr {
+    text-decoration: none;
+    color: white;
+    margin: 0 20px;
+    padding: 8px 18px;
+    font-weight: bold;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+.hr:hover {
+    background-color: orange;
+    box-shadow: 0 0 15px orange;
+    transform: scale(1.1);
+}
+

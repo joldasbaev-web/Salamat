@@ -1,0 +1,162 @@
+body{
+    background-image: url(org.jpg);
+     text-align: left;
+      background-repeat: no-repeat;    
+  background-size: cover;  
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+.div{
+    text-align: center;
+}
+h1{
+    color: rgb(246, 22, 22);
+}
+h2{
+    margin: 0 auto;
+    font-size: 2em;
+    color: rgb(68, 154, 31);
+}
+
+.div {
+    width: 100%;        /* Mobil qurilmada to'liq ekran */
+    padding: 0 15px;    /* Chetlariga ozgina bo'shliq (ekranga yopishib qolmasligi uchun) */
+    margin: 0 auto;     /* Elementni o'rtaga tekislaydi */
+    box-sizing: border-box; /* Padding kenglikka ta'sir qilmasligi uchun */
+}
+
+/* Katta ekranlarda (Kompyuterlarda) */
+@media (min-width: 1024px) {
+    .div {
+        max-width: 1140px; /* Sayt juda yoyilib ketmasligi uchun chegara */
+    }
+}
+
+h3{
+    text-align:center;
+    margin-left: 380px;
+    height: 40px;
+    width: 320px;
+    border-radius: 15px;
+    background-color:rgb(255, 185, 73);
+    font-size: 1.5em;
+    color: rgb(0, 0, 0);
+}
+h3:hover{
+     transform: scale(1.1);
+}
+.box{
+    background-color: rgb(255, 185, 73);
+    max-width: 1200px;
+    width: 90%;
+    margin: 40px auto;
+    padding: 20px;
+}
+.text{
+    text-align: left;
+    width: 500px;
+     color: rgb(0, 0, 0);
+      font-size: 30px;
+}
+.link{
+    color: rgb(0, 0, 0);
+}
+.Logo{
+    height: 200px;
+     width:200px;
+}
+.Logo:hover{
+  transform: scale(1.1);
+}
+.foto{
+  
+    width: 500px;
+    height: 600px;
+    border-radius: 15px;
+}
+.ul{
+     font-size: 25px;   
+    text-align: left;
+    color:rgb(0, 0, 0);
+}
+table{
+   width: 800px;
+   height: 200px;
+}
+.🎮{
+     font-size: 30px;
+text-align: center;
+color: rgb(105, 92, 251);
+margin-left: -100px;
+}
+h5{
+    text-align: left;
+    margin-top:  -90px; 
+}
+.box table {
+    width: 100%;
+}
+
+.box tr {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+
+
+@media (max-width: 768px) {
+
+    .box tr {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .text {
+        width: 100%;
+        font-size: 18px;
+    }
+
+    h3 {
+        margin-left: 0;
+        width: auto;
+    }
+
+    .foto {
+        max-width: 100%;
+    }
+
+    .hr {
+        display: block;
+        margin: 10px 0;
+    }
+}
+
+.menu {
+    position: fixed;    
+    top: 0;
+    left: 0;
+    width: 100%;         
+    background: black;   
+    padding: 15px 0;
+    text-align: center;   
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+
+.hr {
+    text-decoration: none;
+    color: white;
+    margin: 0 20px;
+    padding: 8px 18px;
+    font-weight: bold;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+.hr:hover {
+    background-color: orange;
+    box-shadow: 0 0 15px orange;
+    transform: scale(1.1);
+}
